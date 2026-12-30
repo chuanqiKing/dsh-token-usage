@@ -1,0 +1,4 @@
+- insert:
+    - id: token-usage
+      name: '@local/dsh-token-usage'
+      config: {}

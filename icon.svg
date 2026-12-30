@@ -1,0 +1,11 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dshTokenUsageBars" x1="18" y1="7" x2="18" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AC2FF"/>
+      <stop offset="1" stop-color="#4A65E8"/>
+    </linearGradient>
+  </defs>
+  <rect x="7" y="22" width="22" height="5" rx="2.5" fill="url(#dshTokenUsageBars)"/>
+  <rect x="7" y="15" width="16" height="5" rx="2.5" fill="url(#dshTokenUsageBars)" fill-opacity="0.78"/>
+  <rect x="7" y="8" width="10" height="5" rx="2.5" fill="url(#dshTokenUsageBars)" fill-opacity="0.55"/>
+</svg>
