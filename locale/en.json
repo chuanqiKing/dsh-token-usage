@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Token usage",
+    "description": "Shows the current session's cumulative token count in the right side of the session header. Click it to open a details panel with uncached input, cached input, cache writes, output, cache hit rate, context occupancy, and the estimated system prompt, tool definitions, and message composition. The panel summarizes actual usage by model and marks the model currently selected in the composer (0 tok until it is used). You can enter input, output, cached-input, and cache-write prices per million tokens (CNY by default, also USD) for custom models. Fetch third-party price uses the provider's public price list when available and otherwise asks for manual entry; per-model and total estimated costs are shown. Prices are stored in browser local storage. Token data comes from the built-in tokenUsage, contextPressure, contextBreakdown, and modelSelection projections plus this plugin's by-model usage projection, and covers only the current session. Turning the plugin off removes the header entry."
+  }
+}
